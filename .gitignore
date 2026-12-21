@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+TASK.md
+SUBMISSION.md
+source_data/
